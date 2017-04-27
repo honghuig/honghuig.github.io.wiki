@@ -15,6 +15,8 @@ Warm welcome to [Kevin Tan](https://www.transifex.com/user/profile/KevinTan/), [
 
 # Engage with Our Community
 
+[[Image:http://honghuig.github.io/Facebook.PNG|150px |link=https://www.facebook.com/MicrosoftOSS |alt=Alt text|Title text]]
+
 ![alt text](http://honghuig.github.io/Facebook.PNG "Facebook Logo")[Microsoft Open Source Localization](https://www.facebook.com/MicrosoftOSS)
  
 ![alt text](http://honghuig.github.io/Twitter.PNG "Twitter Logo")[@microsoftl10n](https://twitter.com/MicrosoftL10n)
