@@ -1,5 +1,9 @@
 ![alt text](http://honghuig.github.io/TitleRedC.PNG "Title")
 
+[<img src="https://github.com/Microsoft/Localization/Facebook.PNG">](https://www.facebook.com/MicrosoftOSS)
+
+[![Microsoft Open Source Localization](http://honghuig.github.io/Facebook.PNG)](https://www.facebook.com/MicrosoftOSS)
+
 **Come join us and help shape the international versions of the tools that are used by millions of developers!** It's very simple! Just follow [these instructions](https://github.com/Microsoft/Localization/wiki/Localize-an-Open-Source-Product-through-Transifex) and join one or multiple **[projects](https://github.com/Microsoft/Localization/wiki/Active-Projects)** below.
 
 * [VS Code](https://github.com/Microsoft/Localization/wiki/Visual-Studio-Code-Community-Localization-Project)
@@ -14,8 +18,6 @@ French, Japanese, Italian, German, Korean,  Russian, Simplified Chinese, Traditi
 Warm welcome to [Kevin Tan](https://www.transifex.com/user/profile/KevinTan/), [Kuo Chen Lian](https://www.transifex.com/user/profile/KuoChenLien/), [bestlong](https://www.transifex.com/user/profile/bestlong/), [Maxwell Lin](https://www.transifex.com/user/profile/gallerymax//), [Markus Weber](https://www.transifex.com/user/profile/MrkWeb3/), [Mashima Yasue](https://www.transifex.com/user/profile/Kokumotsu/), [Nikolay Petyuk](https://www.transifex.com/user/profile/NikolayPetyukh/), [ОЗонъ](https://www.transifex.com/user/profile/%D0%9E%D0%97%D0%BE%D0%BD%D1%8A/), and [Jhonathan de Souza Soare](https://www.transifex.com/user/profile/jhomarolo/)! We are so glad you decided to be part of our growing community!
 
 # Engage with Our Community
-
-[[Image:http://honghuig.github.io/Facebook.PNG|150px |link=https://www.facebook.com/MicrosoftOSS |alt=Alt text|Title text]]
 
 ![alt text](http://honghuig.github.io/Facebook.PNG "Facebook Logo")[Microsoft Open Source Localization](https://www.facebook.com/MicrosoftOSS)
  
